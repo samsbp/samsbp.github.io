@@ -1,7 +1,7 @@
 ---
 title: "31122026 - Cigarette, whiskey, wild woman"
 date: 2026-12-30
-draft: false
+draft: true
 ---
 
 Cigarettes + whiskey + wild woman is a deadly combination and for sure it will lead to uncertain life and be in always chaos. You probably end up as dead. The poisonous combination you are signing in for
